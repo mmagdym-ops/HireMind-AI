@@ -1,0 +1,77 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+.eggs/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.manifest
+*.spec
+
+# Environment
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Testing
+coverage/
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+vitest.config.ts.timestamp-*
+
+# Database
+*.db
+*.sqlite3
+
+# Docker
+.docker/
+
+# Alembic
+# Keep versions tracked; ignore local overrides only if needed
+
+# ML artifacts
+machine-learning/models/
+machine-learning/data/
+*.pkl
+*.joblib
+*.h5
+*.onnx
+
+# Misc
+*.bak
+.cache/
+.turbo/
+vite.config.ts.timestamp-*
