@@ -26,9 +26,19 @@ jobs:
           --health-interval 5s
           --health-timeout 5s
           --health-retries 10
+      redis:
+        image: redis:7-alpine
+        ports:
+          - 6379:6379
+        options: >-
+          --health-cmd "redis-cli ping"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
     env:
       SECRET_KEY: ci-secret-key-must-be-at-least-32-characters
       DATABASE_URL: postgresql+asyncpg://resume_screening:resume_screening_secret@localhost:5432/resume_screening
+      REDIS_URL: redis://localhost:6379/0
       CORS_ORIGINS: http://localhost:5173
     steps:
       - uses: actions/checkout@v4
